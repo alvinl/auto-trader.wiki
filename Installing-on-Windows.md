@@ -24,6 +24,8 @@ The following are instructions for running the auto-trader plugin on Windows.
   - `cd stem`
   - `node bin/stem auto2.json`
 
+Remember to check the [notes](https://github.com/alvinl/auto-trader#notes) section and available [commands](https://github.com/alvinl/auto-trader#commands)
+
 ## Troubleshooting
 - Try restarting your computer.
 - If you're on 64bit and having issues running the first `npm install` command see this [this](https://github.com/TooTallNate/node-gyp/wiki/Visual-Studio-2010-Setup).
