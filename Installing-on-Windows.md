@@ -28,6 +28,7 @@ The following are instructions for running the auto-trader plugin on Windows.
 - Try restarting your computer.
 - If you're on 64bit and having issues running the first `npm install` command see this [this](https://github.com/TooTallNate/node-gyp/wiki/Visual-Studio-2010-Setup).
 - [ENOENT stat 'C:\Users\RT\AppData\Roaming\npm'](http://stackoverflow.com/a/25095327)
+- Verify that the 2 accounts that are trading each other have at least 5 tf2 items (the bot will only trade metal by default) and that they are friend with each other.
 - Open an [issue](https://github.com/alvinl/auto-trader/issues) if receive any other errors.
 
 ### Config
