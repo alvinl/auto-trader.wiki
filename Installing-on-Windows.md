@@ -15,7 +15,7 @@ The following are instructions for running the auto-trader plugin on Windows.
   4. `npm install git://github.com/alvinl/auto-trader.git`
 6. (Optional) If you want to use your sentry (ssfn) file that the Steam client uses or your sentry hash from using [Backpack.tf's automatic bot](https://bitbucket.org/srabouin/backpack.tf-automatic/) you can do so by importing them via the [import-scripts](https://github.com/alvinl/auto-trader#scripts).
 7. Create 2 config files inside the `stem` folder with the example config found found [here](#config). One should be named `auto.json` and the other `auto2.json`
-  1. Fill our the username and password properties for `auto.json` with the first account you'll be using to trade farm.
+  1. Fill out the username and password properties for `auto.json` with the first account you'll be using to trade farm.
   2. Fill out the username and password properties for `auto2.json` with the account that the first account will be trading with.
   3. Fill out the `initBot` and `initTradeBot` properties in both files (`auto.json` and `auto2.json`) with the steamID's of the accounts that will be trading each other. For example, if the steamID of the first account is `1234` then make sure both configs have their `initBot` properties set to `1234`. Same thing with the `initTradeBot` properties except use the 2nd bots steamID. Both the `auto.json` and `auto2.json` files should have the same values for `initBot` and `initTradeBot`.
 8. Start the first bot by entering the following command in your command prompt:
