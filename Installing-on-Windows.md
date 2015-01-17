@@ -45,7 +45,9 @@ Remember to check the [notes](https://github.com/alvinl/auto-trader#notes) secti
   "initBot": "76561198089129440",
   "initTradeBot": "76561198089063899",
 
-  "metalsOnly": true,
+  "inventories": ["tf2"],
+
+  "cratesOnly": false,
 
   "notifyThreshold": 5500
 
