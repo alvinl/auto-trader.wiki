@@ -1,6 +1,9 @@
 Windows installation
 ===
 
+### Community guides
+- [Trade.tf's guide](http://steamcommunity.com//sharedfiles/filedetails/?id=377558673)
+
 The following are instructions for running the auto-trader plugin on Windows.
 
 1. Install [Node.js](http://nodejs.org/)
